@@ -1,0 +1,42 @@
+import java.util.Scanner;
+   public class notas {
+     public static void main(String[]args){
+         Scanner dteclado= new Scanner(System.in);
+         double nota1,nota2,nota3,nota4,nota5,nota6,nota7,nota8;
+         double bimestre1,bimestre2,semestre1,bimestre3,bimestre4,semestre2, notaFinal;
+         
+          System.out.println("digite a nota1");
+          nota1=dteclado.nextDouble();
+          System.out.println("digite a nota2");
+          nota2=dteclado.nextDouble();
+          System.out.println("digite a nota3");
+          nota3=dteclado.nextDouble();
+          System.out.println("digite a nota4");
+          nota4=dteclado.nextDouble();
+          System.out.println("digite a nota5");
+          nota5=dteclado.nextDouble();
+          System.out.println("digite a nota6");
+          nota6=dteclado.nextDouble();
+          System.out.println("digite a nota7");
+          nota7=dteclado.nextDouble();
+          System.out.println("digite a nota8");
+          nota8=dteclado.nextDouble();
+          bimestre1=(nota1+nota2)/2;
+          bimestre2=(nota3+nota4)/2;
+          bimestre3=(nota5+nota6)/2;
+          bimestre4=(nota7+nota8)/2;
+          semestre1=(bimestre1+bimestre2)/2;
+          semestre2=(bimestre3+bimestre4)/2;
+          notaFinal=(semestre1+semestre2)/2;
+          System.out.println("1bimestre: "+bimestre1);
+          System.out.println("2bimestre: "+bimestre2);
+          System.out.println("3bimestre: "+bimestre3);
+          System.out.println("4bimestre: "+bimestre4);
+          System.out.println("1semestre: "+semestre1);
+          System.out.println("2semestre: "+semestre2);
+          System.out.println("nota Final: "+ notaFinal);
+     }
+     
+   }
+     
+   }
